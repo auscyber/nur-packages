@@ -30,26 +30,26 @@
     version = "tip";
     src = fetchurl {
       url = "https://github.com/ghostty-org/ghostty/releases/download/tip/ghostty-macos-universal.zip";
-      sha256 = "sha256-H5ITJeRXAANmUY8aC60gjuGzBYZzHGGTvzW7UCwqcb8=";
+      sha256 = "sha256-yYqjYCl58Tk55iWDLv0/z6N7ZKzPYz8JCmpLC4jjNbw=";
     };
   };
   helium-linux = {
     pname = "helium-linux";
-    version = "0.22.5.1";
+    version = "0.22.7.1";
     src = fetchFromGitHub {
       owner = "imputnet";
       repo = "helium-linux";
-      rev = "0.22.5.1";
+      rev = "0.22.7.1";
       fetchSubmodules = false;
-      sha256 = "sha256-zWer5tu+M2n4xElq2KezaFDirHbwcDE1iKEeFj+Ft6M=";
+      sha256 = "sha256-TdukzIy9SiOCLyMH1mOxLUbaWEw6BZSTrIBlJ7gHQ/k=";
     };
   };
   helium-macos = {
     pname = "helium-macos";
-    version = "0.22.5.1";
+    version = "0.22.7.1";
     src = fetchurl {
-      url = "https://github.com/imputnet/helium-macos/releases/download/0.22.5.1/helium_0.22.5.1_arm64-macos.dmg";
-      sha256 = "sha256-fXgPOc9TLt0FVn0JhNc+Cyvy1Q/Lyd/JsLa0bhlEhLM=";
+      url = "https://github.com/imputnet/helium-macos/releases/download/0.22.7.1/helium_0.22.7.1_arm64-macos.dmg";
+      sha256 = "sha256-pDy7HP1OiicCqQ/O826jcVn47X5FCg+Hcjuu5wHZ+YM=";
     };
   };
   kanata = {
@@ -115,18 +115,18 @@
   };
   zen = {
     pname = "zen";
-    version = "1.25b";
+    version = "1.25.1b";
     src = fetchurl {
-      url = "https://github.com/zen-browser/desktop/releases/download/1.25b/zen.macos-universal.dmg";
-      sha256 = "sha256-Y1xI1c5j27FEGDRkQhEAo4DmyEdn5aw383Bbbx8QeoQ=";
+      url = "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.macos-universal.dmg";
+      sha256 = "sha256-a2CcDabyzJLj/G0zRUZmAcGKes5GrW26r/luCrLM1HE=";
     };
   };
   zen-twilight = {
     pname = "zen-twilight";
-    version = "1.25b";
+    version = "1.25.1b";
     src = fetchurl {
       url = "https://github.com/zen-browser/desktop/releases/download/twilight-1/zen.macos-universal.dmg";
-      sha256 = "sha256-2rwn9xyqvJ/ixbW3ebK74nJdehewlx4gYCHqfibgbls=";
+      sha256 = "sha256-AnrTuWww7NE1xKEgRKNELuRDZ6YmlzSc7K6jpM/gEoo=";
     };
   };
 }
