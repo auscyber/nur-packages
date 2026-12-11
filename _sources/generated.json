@@ -39,7 +39,7 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-Q7iMJUbgHpzpJPfsOiInuvoo0p18lr4faIJ0OMQCovg=",
+            "sha256": "sha256-EqLMdNRWdT536ztRvXxhRYbMqA82ocfguLxhqRUUGKM=",
             "type": "url",
             "url": "https://github.com/ghostty-org/ghostty/releases/download/tip/ghostty-macos-universal.zip"
         },
@@ -59,12 +59,12 @@
             "name": null,
             "owner": "imputnet",
             "repo": "helium-linux",
-            "rev": "0.23.0.1",
-            "sha256": "sha256-sPrEjRszMVi6jzaDZr+FA4Aacb2lY+dAJgFnHIo24uk=",
+            "rev": "0.23.1.1",
+            "sha256": "sha256-Kep4XCcy2biGAQFWPKilbFJY511ATgBQQVUADbXSLfw=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "0.23.0.1"
+        "version": "0.23.1.1"
     },
     "helium-macos": {
         "cargoLock": null,
@@ -75,11 +75,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-2Jls/Uo1OZq8r9l2OdqBszz6xq2pTDztVlifEe3nrTQ=",
+            "sha256": "sha256-rMWYX6LRXcb5YFqplCWcWPY/hE2+4Saz/bsfRZyEclU=",
             "type": "url",
-            "url": "https://github.com/imputnet/helium-macos/releases/download/0.23.0.1/helium_0.23.0.1_arm64-macos.dmg"
+            "url": "https://github.com/imputnet/helium-macos/releases/download/0.23.1.1/helium_0.23.1.1_arm64-macos.dmg"
         },
-        "version": "0.23.0.1"
+        "version": "0.23.1.1"
     },
     "kanata": {
         "cargoLock": {
@@ -157,11 +157,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-bqHEXbzabEhyv1F/vGuqNiJE4v5xWBhnO6TQSR1TcYo=",
+            "sha256": "sha256-vcKqkzpv+EdoEinAEJXPbTDELVaWQFFRlBEiyq7IuQE=",
             "type": "url",
-            "url": "https://github.com/pqrs-org/Karabiner-DriverKit-VirtualHIDDevice/archive/v8.9.0.tar.gz"
+            "url": "https://github.com/pqrs-org/Karabiner-DriverKit-VirtualHIDDevice/archive/v9.0.0.tar.gz"
         },
-        "version": "8.9.0"
+        "version": "9.0.0"
     },
     "yabai": {
         "cargoLock": null,
@@ -193,11 +193,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-a2CcDabyzJLj/G0zRUZmAcGKes5GrW26r/luCrLM1HE=",
+            "sha256": "sha256-2rx865itIySFuZJFEtkNuNg2EtzbvMM5WuVDHdpQuY8=",
             "type": "url",
-            "url": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.macos-universal.dmg"
+            "url": "https://github.com/zen-browser/desktop/releases/download/1.26b/zen.macos-universal.dmg"
         },
-        "version": "1.25.1b"
+        "version": "1.26b"
     },
     "zen-twilight": {
         "cargoLock": null,
@@ -208,10 +208,10 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-MjtrBjogIgCp7Xr1m/zBAixKqnOrXWGaudIE5V9myHs=",
+            "sha256": "sha256-hCONko/rB7uK/qJgGIO2GNSfDBd9tmbUXlXBe/f6Vz0=",
             "type": "url",
             "url": "https://github.com/zen-browser/desktop/releases/download/twilight-1/zen.macos-universal.dmg"
         },
-        "version": "1.25.1b"
+        "version": "1.26b"
     }
 }

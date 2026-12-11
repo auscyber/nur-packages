@@ -30,26 +30,26 @@
     version = "tip";
     src = fetchurl {
       url = "https://github.com/ghostty-org/ghostty/releases/download/tip/ghostty-macos-universal.zip";
-      sha256 = "sha256-Q7iMJUbgHpzpJPfsOiInuvoo0p18lr4faIJ0OMQCovg=";
+      sha256 = "sha256-EqLMdNRWdT536ztRvXxhRYbMqA82ocfguLxhqRUUGKM=";
     };
   };
   helium-linux = {
     pname = "helium-linux";
-    version = "0.23.0.1";
+    version = "0.23.1.1";
     src = fetchFromGitHub {
       owner = "imputnet";
       repo = "helium-linux";
-      rev = "0.23.0.1";
+      rev = "0.23.1.1";
       fetchSubmodules = false;
-      sha256 = "sha256-sPrEjRszMVi6jzaDZr+FA4Aacb2lY+dAJgFnHIo24uk=";
+      sha256 = "sha256-Kep4XCcy2biGAQFWPKilbFJY511ATgBQQVUADbXSLfw=";
     };
   };
   helium-macos = {
     pname = "helium-macos";
-    version = "0.23.0.1";
+    version = "0.23.1.1";
     src = fetchurl {
-      url = "https://github.com/imputnet/helium-macos/releases/download/0.23.0.1/helium_0.23.0.1_arm64-macos.dmg";
-      sha256 = "sha256-2Jls/Uo1OZq8r9l2OdqBszz6xq2pTDztVlifEe3nrTQ=";
+      url = "https://github.com/imputnet/helium-macos/releases/download/0.23.1.1/helium_0.23.1.1_arm64-macos.dmg";
+      sha256 = "sha256-rMWYX6LRXcb5YFqplCWcWPY/hE2+4Saz/bsfRZyEclU=";
     };
   };
   kanata = {
@@ -96,10 +96,10 @@
   };
   karabiner-dk = {
     pname = "karabiner-dk";
-    version = "8.9.0";
+    version = "9.0.0";
     src = fetchurl {
-      url = "https://github.com/pqrs-org/Karabiner-DriverKit-VirtualHIDDevice/archive/v8.9.0.tar.gz";
-      sha256 = "sha256-bqHEXbzabEhyv1F/vGuqNiJE4v5xWBhnO6TQSR1TcYo=";
+      url = "https://github.com/pqrs-org/Karabiner-DriverKit-VirtualHIDDevice/archive/v9.0.0.tar.gz";
+      sha256 = "sha256-vcKqkzpv+EdoEinAEJXPbTDELVaWQFFRlBEiyq7IuQE=";
     };
   };
   yabai = {
@@ -115,18 +115,18 @@
   };
   zen = {
     pname = "zen";
-    version = "1.25.1b";
+    version = "1.26b";
     src = fetchurl {
-      url = "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.macos-universal.dmg";
-      sha256 = "sha256-a2CcDabyzJLj/G0zRUZmAcGKes5GrW26r/luCrLM1HE=";
+      url = "https://github.com/zen-browser/desktop/releases/download/1.26b/zen.macos-universal.dmg";
+      sha256 = "sha256-2rx865itIySFuZJFEtkNuNg2EtzbvMM5WuVDHdpQuY8=";
     };
   };
   zen-twilight = {
     pname = "zen-twilight";
-    version = "1.25.1b";
+    version = "1.26b";
     src = fetchurl {
       url = "https://github.com/zen-browser/desktop/releases/download/twilight-1/zen.macos-universal.dmg";
-      sha256 = "sha256-MjtrBjogIgCp7Xr1m/zBAixKqnOrXWGaudIE5V9myHs=";
+      sha256 = "sha256-hCONko/rB7uK/qJgGIO2GNSfDBd9tmbUXlXBe/f6Vz0=";
     };
   };
 }
