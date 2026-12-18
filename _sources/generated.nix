@@ -30,7 +30,7 @@
     version = "tip";
     src = fetchurl {
       url = "https://github.com/ghostty-org/ghostty/releases/download/tip/ghostty-macos-universal.zip";
-      sha256 = "sha256-PjHPGAj9OnN0l6Dp9s4yVx7sSK4oigUiS+mUCjRGs9Y=";
+      sha256 = "sha256-J2nOIhC7Zvf8gBRKwNYbOP6U8Z++xFwirMRq3/cZlqo=";
     };
   };
   helium-linux = {
@@ -54,16 +54,16 @@
   };
   kanata = {
     pname = "kanata";
-    version = "v1.13.0-prerelease-1";
+    version = "v1.13.0";
     src = fetchFromGitHub {
       owner = "jtroo";
       repo = "kanata";
-      rev = "v1.13.0-prerelease-1";
+      rev = "v1.13.0";
       fetchSubmodules = false;
-      sha256 = "sha256-EDmhgP8P4wZolP9QZDrO0VOODd5c0416ruPNIeftLys=";
+      sha256 = "sha256-EelkEZvYIWoQLivSsRomWCiWzigsIbjQvyxsfv4/jqA=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-EDmhgP8P4wZolP9QZDrO0VOODd5c0416ruPNIeftLys=/Cargo.lock";
+      lockFile = ./. + "/sha256-EelkEZvYIWoQLivSsRomWCiWzigsIbjQvyxsfv4_jqA=/Cargo.lock";
       outputHashes = {
         
       };
@@ -126,7 +126,7 @@
     version = "1.26b";
     src = fetchurl {
       url = "https://github.com/zen-browser/desktop/releases/download/twilight-1/zen.macos-universal.dmg";
-      sha256 = "sha256-rG9hSl2TCxelqd6NGuN57L/vSObw8U5noLpxDOlHR+Q=";
+      sha256 = "sha256-U5RBLKZcljtYaj2J3r4RFzRvhWZkqECBCu8RC+de0Ko=";
     };
   };
 }
