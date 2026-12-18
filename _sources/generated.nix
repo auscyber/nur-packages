@@ -35,21 +35,21 @@
   };
   helium-linux = {
     pname = "helium-linux";
-    version = "0.23.3.1";
+    version = "0.23.4.1";
     src = fetchFromGitHub {
       owner = "imputnet";
       repo = "helium-linux";
-      rev = "0.23.3.1";
+      rev = "0.23.4.1";
       fetchSubmodules = false;
-      sha256 = "sha256-USAGxExaujwO8gkN9wNEPmxbn11qywuKIG9L6YWqj0g=";
+      sha256 = "sha256-pl6c9l7epumbrnClDEii+xzC0jP9kkI4QI7cYMGscJg=";
     };
   };
   helium-macos = {
     pname = "helium-macos";
-    version = "0.23.3.1";
+    version = "0.23.4.1";
     src = fetchurl {
-      url = "https://github.com/imputnet/helium-macos/releases/download/0.23.3.1/helium_0.23.3.1_arm64-macos.dmg";
-      sha256 = "sha256-JTebfbuRZbGmS/sUOHMWuFYq+Uext/6jQTu697QuQ6k=";
+      url = "https://github.com/imputnet/helium-macos/releases/download/0.23.4.1/helium_0.23.4.1_arm64-macos.dmg";
+      sha256 = "sha256-WM+nPeldCg7oQ2gHl7qpOBm9guM9/0CiZhYvVQ74Uzc=";
     };
   };
   kanata = {
@@ -115,15 +115,15 @@
   };
   zen = {
     pname = "zen";
-    version = "1.26b";
+    version = "1.27b";
     src = fetchurl {
-      url = "https://github.com/zen-browser/desktop/releases/download/1.26b/zen.macos-universal.dmg";
-      sha256 = "sha256-2rx865itIySFuZJFEtkNuNg2EtzbvMM5WuVDHdpQuY8=";
+      url = "https://github.com/zen-browser/desktop/releases/download/1.27b/zen.macos-universal.dmg";
+      sha256 = "sha256-/zsoOYUnTTRRFpb/WPwouQZ4ziVXMne5+LQwH0TqKoM=";
     };
   };
   zen-twilight = {
     pname = "zen-twilight";
-    version = "1.26b";
+    version = "1.27b";
     src = fetchurl {
       url = "https://github.com/zen-browser/desktop/releases/download/twilight-1/zen.macos-universal.dmg";
       sha256 = "sha256-U5RBLKZcljtYaj2J3r4RFzRvhWZkqECBCu8RC+de0Ko=";
