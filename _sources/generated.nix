@@ -96,10 +96,10 @@
   };
   karabiner-dk = {
     pname = "karabiner-dk";
-    version = "9.0.0";
+    version = "9.1.0";
     src = fetchurl {
-      url = "https://github.com/pqrs-org/Karabiner-DriverKit-VirtualHIDDevice/archive/v9.0.0.tar.gz";
-      sha256 = "sha256-vcKqkzpv+EdoEinAEJXPbTDELVaWQFFRlBEiyq7IuQE=";
+      url = "https://github.com/pqrs-org/Karabiner-DriverKit-VirtualHIDDevice/archive/v9.1.0.tar.gz";
+      sha256 = "sha256-UZjJrfJsgaDT9KwT3B1lQRacmOx8juF3IocJnNck3zI=";
     };
   };
   yabai = {
@@ -115,18 +115,18 @@
   };
   zen = {
     pname = "zen";
-    version = "1.27b";
+    version = "1.27.1b";
     src = fetchurl {
-      url = "https://github.com/zen-browser/desktop/releases/download/1.27b/zen.macos-universal.dmg";
-      sha256 = "sha256-/zsoOYUnTTRRFpb/WPwouQZ4ziVXMne5+LQwH0TqKoM=";
+      url = "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.macos-universal.dmg";
+      sha256 = "sha256-uP4SM3qUBmLOZHaEuwEtwR/KxbJkMWPe2B05OunkfN0=";
     };
   };
   zen-twilight = {
     pname = "zen-twilight";
-    version = "1.27b";
+    version = "1.27.1b";
     src = fetchurl {
       url = "https://github.com/zen-browser/desktop/releases/download/twilight-1/zen.macos-universal.dmg";
-      sha256 = "sha256-U5RBLKZcljtYaj2J3r4RFzRvhWZkqECBCu8RC+de0Ko=";
+      sha256 = "sha256-kC1S1wOxpOBqXVAGOtBr4n3JeZNub4ZlTXe+5KV/KPY=";
     };
   };
 }
