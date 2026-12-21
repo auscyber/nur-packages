@@ -30,7 +30,7 @@
     version = "tip";
     src = fetchurl {
       url = "https://github.com/ghostty-org/ghostty/releases/download/tip/ghostty-macos-universal.zip";
-      sha256 = "sha256-UmyHoLbji25+ssrG1uU9LLO7BYAR9NhGSbOue2hcJWM=";
+      sha256 = "sha256-LaXMACZIeAGovITA817DH+rYg3CTyKtt5rVfdPh66gY=";
     };
   };
   helium-linux = {
