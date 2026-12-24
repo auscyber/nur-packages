@@ -115,18 +115,18 @@
   };
   zen = {
     pname = "zen";
-    version = "1.27.1b";
+    version = "1.28b";
     src = fetchurl {
-      url = "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.macos-universal.dmg";
-      sha256 = "sha256-uP4SM3qUBmLOZHaEuwEtwR/KxbJkMWPe2B05OunkfN0=";
+      url = "https://github.com/zen-browser/desktop/releases/download/1.28b/zen.macos-universal.dmg";
+      sha256 = "sha256-FqmjkZ/IxX34IEQGYJmiFtyNJ2Ysruwjj5d+jDmBCVg=";
     };
   };
   zen-twilight = {
     pname = "zen-twilight";
-    version = "1.27.1b";
+    version = "1.28b";
     src = fetchurl {
       url = "https://github.com/zen-browser/desktop/releases/download/twilight-1/zen.macos-universal.dmg";
-      sha256 = "sha256-TWcA1swS5noMTF8NzEIJssnUoBJLXF4B7AMGfDc9Y+Q=";
+      sha256 = "sha256-Z6hJk+81QKrfuYC4qK4EYkoSSVNlCWdnORawxo2a3vo=";
     };
   };
 }
