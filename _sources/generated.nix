@@ -30,7 +30,7 @@
     version = "tip";
     src = fetchurl {
       url = "https://github.com/ghostty-org/ghostty/releases/download/tip/ghostty-macos-universal.zip";
-      sha256 = "sha256-8DRz9tStna+Vbz36Ywc5H4UCE0Hee0Rpe7/iPcJu+Ic=";
+      sha256 = "sha256-+4qno4ldWPsDRi7MbIgEL//45twQ7FVlFCWmsrKKz3Y=";
     };
   };
   helium-linux = {
@@ -126,7 +126,7 @@
     version = "1.28b";
     src = fetchurl {
       url = "https://github.com/zen-browser/desktop/releases/download/twilight-1/zen.macos-universal.dmg";
-      sha256 = "sha256-NaZ0Cmeli/GltfAUnBYYvBrK7d3cSWZcCwJhont8eLI=";
+      sha256 = "sha256-tx2cOsc+7lDb+1K3n4rN5x4HJur3cNEKPbSVEmhCDDg=";
     };
   };
 }
