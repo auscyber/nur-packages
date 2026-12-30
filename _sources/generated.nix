@@ -126,7 +126,7 @@
     version = "1.28b";
     src = fetchurl {
       url = "https://github.com/zen-browser/desktop/releases/download/twilight-1/zen.macos-universal.dmg";
-      sha256 = "sha256-tx2cOsc+7lDb+1K3n4rN5x4HJur3cNEKPbSVEmhCDDg=";
+      sha256 = "sha256-dpwh6/6VD/EIl/dIPw8AK7GCcrMjiMpOXfbuqMjq5NU=";
     };
   };
 }
