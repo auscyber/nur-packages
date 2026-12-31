@@ -30,7 +30,7 @@
     version = "tip";
     src = fetchurl {
       url = "https://github.com/ghostty-org/ghostty/releases/download/tip/ghostty-macos-universal.zip";
-      sha256 = "sha256-+4qno4ldWPsDRi7MbIgEL//45twQ7FVlFCWmsrKKz3Y=";
+      sha256 = "sha256-hsAldLbr3LuID+Oh6RvEZt/BIHyulYCOLk240ThMO0w=";
     };
   };
   helium-linux = {
@@ -96,10 +96,10 @@
   };
   karabiner-dk = {
     pname = "karabiner-dk";
-    version = "9.1.0";
+    version = "10.0.0";
     src = fetchurl {
-      url = "https://github.com/pqrs-org/Karabiner-DriverKit-VirtualHIDDevice/archive/v9.1.0.tar.gz";
-      sha256 = "sha256-UZjJrfJsgaDT9KwT3B1lQRacmOx8juF3IocJnNck3zI=";
+      url = "https://github.com/pqrs-org/Karabiner-DriverKit-VirtualHIDDevice/archive/v10.0.0.tar.gz";
+      sha256 = "sha256-wg1QhAIel+E9Kta2hWVbti3Z/04SrfLI40Lz8qG2rKg=";
     };
   };
   yabai = {
